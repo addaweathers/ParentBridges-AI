@@ -1,0 +1,34 @@
+{
+  "0": {
+    "name": "Medical/Behavioral",
+    "definition": "Health, doctor or dentist visits, illness, fever, medication, allergies, therapy Messages related to the child's physical, mental, or emotional health, medical appointment dates and times, medications, vaccines, behavioral concerns, and pertinent medical care or therapies."
+  },
+  "1": {
+    "name": "Child Exchange/Parenting Time",
+    "definition": "pick up, drop off, running late, on my way, weekend schedule, custody swap, parenting time, visitation, holiday schedule, trading days, bringing him/her back, meet at the house, time change Communications regarding custody schedules, pickup and drop-off logistics, holiday rotations, vacation planning, schedule changes, and transportation arrangements."
+  },
+  "2": {
+    "name": "Household Rules",
+    "definition": "clothes, jacket, shoes, shirt, pants, bedtime, screen time, video games, chores, grounding, curfew, food or snack rules, and daily routines Discussions about consistent boundaries, discipline approaches, screen time limits, bedtimes, chores, diet, and daily routines across both homes."
+  },
+  "3": {
+    "name": "Extracurriculars",
+    "definition": "sports practice, games, tournaments, lessons, recitals, coaches, uniforms, summer camp, playdates Messages covering sports, clubs, music lessons, camps, practice and game schedules, equipment needs, and attendance at events."
+  },
+  "4": {
+    "name": "Financial",
+    "definition": "copay, Child support, splitting expenses, receipts, reimbursements, Venmo, medical co-pays, school fees, and buying clothes or gear Communications involving shared child-related expenses, reimbursements, receipts, child support, insurance coverage, and budgeting for major purchases."
+  },
+  "5": {
+    "name": "Education",
+    "definition": "academic, grades, report cards, teacher conference, IEP meeting, tutoring, failing, passing, class, study habits Messages concerning school enrollment, grades, homework, parent-teacher conferences, IEPs/504 plans, school events, and teacher communications."
+  },
+  "6": {
+    "name": "Other",
+    "definition": "This topic is reserved for off-topic communication that is irrelevant to the child(ren) or parenting responsibilities."
+  },
+  "7": {
+    "name": "Hostility",
+    "definition": "CPS, call CPS, tell the judge, back to court, illegal, steal my days, doesn't want to see you, doesn't want to go with you, ruining, hateful, spiteful, look bad"
+  }
+}

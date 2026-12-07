@@ -1,0 +1,13 @@
+bertopic
+emoji
+gradio>=4.0.0
+matplotlib
+numpy
+pandas
+pdfplumber
+pypdf
+python-dateutil
+scikit-learn
+sentence-transformers
+torch
+transformers
