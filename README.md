@@ -35,13 +35,13 @@ Before running the app, you need one free program installed on your computer:
    - Double-click the downloaded installer.
    - **Very important:** At the bottom of the first installer screen, check the box that says **"Add python.exe to PATH"**, then click **Install Now**.
 2. **Place the project folder on your Desktop:**
-   - Unzip the downloaded `coparenting_nlp_refactored.zip` file so you have a folder named `coparenting_nlp` on your Desktop.
+   - Unzip the downloaded `ParentBridges-AI.zip` file so you have a folder named `parentbridges` on your Desktop.
 3. **Open Command Prompt:**
    - Press the **Windows key** on your keyboard, type `cmd`, and press **Enter** to open the black Command Prompt window.
 4. **Move into the project folder:**
    - Copy and paste the command below into Command Prompt, then press **Enter**:
      ```bat
-     cd Desktop\coparenting_nlp
+     cd Desktop\parentbridges
      ```
 5. **Create a clean workspace and install the required tools (one-time setup):**
    - Run each of these commands one at a time (wait for each one to finish before running the next):
@@ -60,7 +60,7 @@ Before running the app, you need one free program installed on your computer:
    python main.py
    ```
 
-*(Next time you want to use the app, simply open Command Prompt and run `cd Desktop\coparenting_nlp`, then `venv\Scripts\activate`, then `python main.py`.)*
+*(Next time you want to use the app, simply open Command Prompt and run `cd Desktop\parentbridges`, then `venv\Scripts\activate`, then `python main.py`.)*
 
 ---
 
@@ -69,13 +69,13 @@ Before running the app, you need one free program installed on your computer:
 1. **Install Python:**
    - Go to [https://www.python.org/downloads/](https://www.python.org/downloads/), download the macOS installer, double-click it, and follow the prompts to finish installing.
 2. **Place the project folder on your Desktop:**
-   - Double-click `coparenting_nlp_refactored.zip` so you have a folder named `coparenting_nlp` on your Desktop.
+   - Double-click `ParentBridges-AI.zip` so you have a folder named `parentbridges` on your Desktop.
 3. **Open Terminal:**
    - Press **Command (⌘) + Space**, type `Terminal`, and press **Enter**.
 4. **Move into the project folder:**
    - Copy and paste the command below into Terminal and press **Enter**:
      ```bash
-     cd ~/Desktop/coparenting_nlp
+     cd ~/Desktop/parentbridges
      ```
 5. **Create a clean workspace and install the required tools (one-time setup):**
    ```bash
@@ -92,7 +92,7 @@ Before running the app, you need one free program installed on your computer:
    python3 main.py
    ```
 
-*(Next time you want to use the app, open Terminal and run `cd ~/Desktop/coparenting_nlp`, then `source venv/bin/activate`, then `python3 main.py`.)*
+*(Next time you want to use the app, open Terminal and run `cd ~/Desktop/parentbridges`, then `source venv/bin/activate`, then `python3 main.py`.)*
 
 ---
 
@@ -103,9 +103,9 @@ Before running the app, you need one free program installed on your computer:
      ```bash
      sudo apt-get update && sudo apt-get install -y python3 python3-venv python3-pip
      ```
-2. **Place the project folder on your Desktop** (unzip `coparenting_nlp_refactored.zip` into `~/Desktop/coparenting_nlp`), then move into it:
+2. **Place the project folder on your Desktop** (unzip `ParentBridges-AI.zip` into `~/Desktop/parentbridges`), then move into it:
    ```bash
-   cd ~/Desktop/coparenting_nlp
+   cd ~/Desktop/parentbridges
    ```
 3. **Create a clean workspace and install the required tools (one-time setup):**
    ```bash
@@ -143,7 +143,7 @@ Before running the app, you need one free program installed on your computer:
 
 ### Top Bar: Uploading Your Messages
 
-- **Upload Message Export (`.pdf`, `.csv`, or `.txt`):** Click inside this box (or drag and drop a file onto it) to upload your co-parenting message export. You can upload PDFs directly (such as exports from OurFamilyWizard, TalkingParents, or AppClose), spreadsheet `.csv` files, or plain `.txt` message logs. Whenever you upload a file here, the app will always analyze your uploaded file.
+- **Upload Message Export (`.pdf`, `.csv`, or `.txt`):** Click inside this box (or drag and drop a file onto it) to upload your co-parenting message export. You can upload PDFs directly, spreadsheet `.csv` files, or plain `.txt` message logs. Whenever you upload a file here, the app will always analyze your uploaded file.
 - **Use sample local dataset (`categorized_messages.csv`):** A checkbox (unchecked by default). If you want to test the app right away without uploading your own messages, check this box and click **Run Analysis**. If you upload a file later, this box automatically unchecks itself.
 - **Run Analysis** *(dark button)*: Click this button after uploading your file (and filling in any optional names) to start processing. Depending on the number of messages, analysis usually takes a few seconds to a minute on a standard computer.
 
@@ -226,7 +226,7 @@ sample_1.pdf and sample_2.txt
 ### Problem 1: "ModuleNotFoundError: No module named ..." (Missing Dependencies)
 - **What it means:** One of the helper libraries isn't installed yet, or your virtual environment (`venv`) wasn't activated before running the app.
 - **How to fix it:**
-  1. Make sure you are inside the `coparenting_nlp` folder in Terminal or Command Prompt.
+  1. Make sure you are inside the `parentbridges` folder in Terminal or Command Prompt.
   2. Activate your virtual environment:
      - **Windows:** `venv\Scripts\activate`
      - **Mac / Linux:** `source venv/bin/activate`
