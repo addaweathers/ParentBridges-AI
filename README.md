@@ -53,7 +53,7 @@ Before running the app, you need one free program installed on your computer:
    *(This downloads the helper libraries listed in `requirements.txt` and may take 2–5 minutes.)*
 6. **Download the two offline AI models to your computer (one-time setup):**
    ```bat
-   python -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally!')"
+   python -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally')"
    ```
 7. **Start the app:**
    ```bat
@@ -85,7 +85,7 @@ Before running the app, you need one free program installed on your computer:
    ```
 6. **Download the two offline AI models to your computer (one-time setup):**
    ```bash
-   python3 -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally!')"
+   python3 -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally')"
    ```
 7. **Start the app:**
    ```bash
@@ -115,7 +115,7 @@ Before running the app, you need one free program installed on your computer:
    ```
 4. **Download the two offline AI models to your computer (one-time setup):**
    ```bash
-   python3 -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally!')"
+   python3 -c "from sentence_transformers import SentenceTransformer; from transformers import AutoTokenizer, AutoModelForSequenceClassification; SentenceTransformer('BAAI/bge-base-en-v1.5'); AutoTokenizer.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); AutoModelForSequenceClassification.from_pretrained('cardiffnlp/twitter-roberta-base-sentiment-latest'); print('Models saved locally')"
    ```
 5. **Start the app:**
    ```bash
